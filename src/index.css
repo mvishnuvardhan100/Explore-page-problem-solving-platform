@@ -1,0 +1,16 @@
+body {
+  padding: 0px;
+  margin: 0px;
+  font-family: 'Comic Sans MS', cursive, sans-serif; 
+}
+
+.verticalCenter {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.horizontalCenter {
+  display: flex;
+  justify-content: center;
+}

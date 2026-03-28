@@ -1,0 +1,30 @@
+.topBar {
+  display: flex;
+  justify-content: space-around;
+  font-size: 42px;
+  padding-top: 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid black;
+} 
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  background-color: black;
+  color: white;
+  height: 50px;
+  width: 150px;
+  display: block;
+  border-radius: 15px;
+  font-size: 20px;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+  font-weight: bolder;
+  font-size: 22px;
+}
